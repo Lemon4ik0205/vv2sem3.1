@@ -1,0 +1,471 @@
+/* Базовые стили (для десктопов) */
+body {
+    margin: 0;
+    color: #fff;
+    background: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #2e5151;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.cta-button {
+    background-color: #1A3E3E;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-image: url('images/главная.png'); 
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.search-form {
+    background: rgba(255,255,255,0.8);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    max-width: 900px;
+}
+
+.search-form select,
+.search-form input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.search-form button {
+    padding: 10px 20px;
+    background-color: #1A3E3E;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bestsellers { 
+    margin-top: 50px; 
+}
+
+.add-to-cart { 
+    width: 86%; 
+}
+
+.card-img-top { 
+    width: 150px; 
+    margin: 15px auto;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(44%) sepia(76%) saturate(2500%) hue-rotate(310deg) brightness(99%) contrast(101%);
+    width: 40px;
+    height: 40px;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #1A3E3E;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* Стили для аккордеона */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.header h1 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.side-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.accordion {
+    --bs-accordion-border-color: #e9ecef;
+    --bs-accordion-btn-focus-border-color: #3498db;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+}
+
+.accordion-button {
+    font-weight: 600;
+    padding: 18px 20px;
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    font-size: 1.1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #3498db;
+    color: white;
+}
+
+.accordion-button::after {
+    content: "▼";
+    background-image: none;
+    transform: rotate(0deg);
+    transition: transform 0.2s ease;
+    font-size: 0.8rem;
+    width: auto;
+    height: auto;
+}
+
+.accordion-button:not(.collapsed)::after {
+    transform: rotate(180deg);
+}
+
+.accordion-body {
+    padding: 25px;
+    background-color: white;
+    line-height: 1.6;
+}
+
+.country-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.country-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.country-list li:last-child {
+    border-bottom: none;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Медиа-запросы для адаптивности */
+
+/* Ноутбуки (1024px - 1440px) */
+@media (max-width: 1440px) and (min-width: 1024px) {
+    .container {
+        max-width: 1000px;
+        padding: 15px;
+    }
+    
+    .hero h1 {
+        font-size: 2.2em;
+    }
+    
+    .search-form {
+        max-width: 800px;
+        padding: 15px;
+    }
+    
+    .content-wrapper {
+        gap: 15px;
+    }
+    
+    .side-image {
+        height: 450px;
+    }
+    
+    .accordion-button {
+        padding: 16px 18px;
+        font-size: 1rem;
+    }
+}
+
+/* Планшеты (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .container {
+        max-width: 90%;
+        padding: 15px;
+    }
+    
+    header {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .logo {
+        font-size: 20px;
+    }
+    
+    nav {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+        text-align: center;
+    }
+    
+    nav a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+    
+    .hero {
+        height: 70vh;
+    }
+    
+    .hero h1 {
+        font-size: 1.8em;
+        margin-bottom: 15px;
+    }
+    
+    .search-form {
+        max-width: 90%;
+        padding: 15px;
+        gap: 8px;
+    }
+    
+    .search-form select,
+    .search-form input {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .content-wrapper {
+        grid-template-columns: 1fr 3fr 1fr;
+        gap: 15px;
+    }
+    
+    .side-image {
+        height: 400px;
+    }
+    
+    .accordion-button {
+        padding: 14px 16px;
+        font-size: 1rem;
+    }
+    
+    .accordion-body {
+        padding: 20px;
+    }
+    
+    .card-img-top {
+        width: 120px;
+    }
+    
+    .add-to-cart {
+        width: 90%;
+    }
+}
+
+/* Телефоны (до 767px) */
+@media (max-width: 767px) {
+    .container {
+        max-width: 95%;
+        padding: 10px;
+    }
+    
+    body {
+        padding: 10px;
+    }
+    
+    header {
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .logo {
+        font-size: 18px;
+        text-align: center;
+    }
+    
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    nav a {
+        margin: 0;
+        font-size: 13px;
+        padding: 5px 10px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 4px;
+    }
+    
+    .cta-button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .hero {
+        height: 60vh;
+        padding: 20px 10px;
+    }
+    
+    .hero h1 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+    }
+    
+    .search-form {
+        max-width: 95%;
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .search-form select,
+    .search-form input {
+        padding: 10px;
+        font-size: 16px; /* Увеличиваем для удобства на мобильных */
+    }
+    
+    .search-form button {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+    
+    .content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .side-image {
+        height: 250px;
+        order: -1; /* Перемещаем изображения вверх на мобильных */
+    }
+    
+    .side-image:last-child {
+        order: 1; /* Второе изображение в конец */
+    }
+    
+    .accordion-container {
+        order: 0; /* Аккордеон посередине */
+    }
+    
+    .accordion-button {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+    
+    .accordion-body {
+        padding: 15px;
+    }
+    
+    .country-list li {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+    
+    .bestsellers {
+        margin-top: 30px;
+    }
+    
+    .card-img-top {
+        width: 100px;
+        margin: 10px auto;
+    }
+    
+    .add-to-cart {
+        width: 95%;
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .footer {
+        margin-top: 30px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Очень маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.3em;
+    }
+    
+    .search-form {
+        padding: 10px;
+    }
+    
+    .side-image {
+        height: 200px;
+    }
+    
+    .accordion-button {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    nav a {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    
+    .logo {
+        font-size: 16px;
+    }
+}
